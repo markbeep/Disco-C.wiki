@@ -1,2 +1,1 @@
-Welcome to the Disco-C wiki!
-There's nothing here yet.
+The wiki can be found here https://markc.su/Disco-C
